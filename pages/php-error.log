@@ -1,0 +1,1438 @@
+[27-Mar-2025 08:09:40 Europe/Berlin] JSON data received: {"products":[{"product_id":"1","quantity":"59","unit_id":"1","brand":"PAN-NET","code":"CJ688TGBL","description":"TX6 PLUS JACK MODULE WITH ENHANCED GIGA TX TERMINATION STYLE T567 A/B WIRING, RJ45 PATENT #RE38, 519 BLACK"}],"posting_date":"2025-03-27","delivery_date":"2025-03-27","from_company_id":"6","to_company_id":"6","po_number":"1","reference_po":"1","dr_number":"1"}
+[27-Mar-2025 08:09:40 Europe/Berlin] Decoded data: Array
+(
+    [products] => Array
+        (
+            [0] => Array
+                (
+                    [product_id] => 1
+                    [quantity] => 59
+                    [unit_id] => 1
+                    [brand] => PAN-NET
+                    [code] => CJ688TGBL
+                    [description] => TX6 PLUS JACK MODULE WITH ENHANCED GIGA TX TERMINATION STYLE T567 A/B WIRING, RJ45 PATENT #RE38, 519 BLACK
+                )
+
+        )
+
+    [posting_date] => 2025-03-27
+    [delivery_date] => 2025-03-27
+    [from_company_id] => 6
+    [to_company_id] => 6
+    [po_number] => 1
+    [reference_po] => 1
+    [dr_number] => 1
+)
+
+[27-Mar-2025 08:09:40 Europe/Berlin] Total Products Received: 1
+[27-Mar-2025 08:09:41 Europe/Berlin] Processing Product - Data: Array
+(
+    [product_id] => 1
+    [quantity] => 59
+    [unit_id] => 1
+    [brand] => PAN-NET
+    [code] => CJ688TGBL
+    [description] => TX6 PLUS JACK MODULE WITH ENHANCED GIGA TX TERMINATION STYLE T567 A/B WIRING, RJ45 PATENT #RE38, 519 BLACK
+)
+
+[27-Mar-2025 08:09:41 Europe/Berlin] Product ID: 1 - Base Unit ID: 1
+[27-Mar-2025 08:09:41 Europe/Berlin] Skipping conversion for Product ID: 1 | Base Unit and Target Unit are the same.
+[27-Mar-2025 08:09:41 Europe/Berlin] No Computation Rule Found for Product ID: 1
+[27-Mar-2025 08:09:41 Europe/Berlin] Stock Processing - Product ID: 1 | Final Quantity to Update: 59
+[27-Mar-2025 08:10:16 Europe/Berlin] JSON data received: {"products":[{"product_id":"2","quantity":"32","unit_id":"1","brand":"PAN-NET","code":"CJ688TGWH","description":"TX6 PLUS JACK MODULE WITH ENHANCED GIGA TX TERMINATION STYLE T567 A/B WIRING, RJ45 PATENT #RE38, 519 WHITE"}],"posting_date":"2025-03-27","delivery_date":"2025-03-27","from_company_id":"6","to_company_id":"6","po_number":"2","reference_po":"2","dr_number":"2"}
+[27-Mar-2025 08:10:16 Europe/Berlin] Decoded data: Array
+(
+    [products] => Array
+        (
+            [0] => Array
+                (
+                    [product_id] => 2
+                    [quantity] => 32
+                    [unit_id] => 1
+                    [brand] => PAN-NET
+                    [code] => CJ688TGWH
+                    [description] => TX6 PLUS JACK MODULE WITH ENHANCED GIGA TX TERMINATION STYLE T567 A/B WIRING, RJ45 PATENT #RE38, 519 WHITE
+                )
+
+        )
+
+    [posting_date] => 2025-03-27
+    [delivery_date] => 2025-03-27
+    [from_company_id] => 6
+    [to_company_id] => 6
+    [po_number] => 2
+    [reference_po] => 2
+    [dr_number] => 2
+)
+
+[27-Mar-2025 08:10:16 Europe/Berlin] Total Products Received: 1
+[27-Mar-2025 08:10:16 Europe/Berlin] Processing Product - Data: Array
+(
+    [product_id] => 2
+    [quantity] => 32
+    [unit_id] => 1
+    [brand] => PAN-NET
+    [code] => CJ688TGWH
+    [description] => TX6 PLUS JACK MODULE WITH ENHANCED GIGA TX TERMINATION STYLE T567 A/B WIRING, RJ45 PATENT #RE38, 519 WHITE
+)
+
+[27-Mar-2025 08:10:16 Europe/Berlin] Product ID: 2 - Base Unit ID: 1
+[27-Mar-2025 08:10:16 Europe/Berlin] Skipping conversion for Product ID: 2 | Base Unit and Target Unit are the same.
+[27-Mar-2025 08:10:16 Europe/Berlin] No Computation Rule Found for Product ID: 2
+[27-Mar-2025 08:10:16 Europe/Berlin] Stock Processing - Product ID: 2 | Final Quantity to Update: 32
+[27-Mar-2025 08:11:37 Europe/Berlin] JSON data received: {"products":[{"product_id":"3","quantity":"270","unit_id":"1","brand":"PAN-NET","code":"CJ688TPYL","description":"TX6 PLUS JACK MODULE WITH ENHANCED GIGA TX TERMINATION STYLE T567 A/B WIRING, RJ45 PATENT #RE38, 519 YELLOW"}],"posting_date":"2025-03-27","delivery_date":"2025-03-27","from_company_id":"6","to_company_id":"6","po_number":"3","reference_po":"3","dr_number":"3"}
+[27-Mar-2025 08:11:37 Europe/Berlin] Decoded data: Array
+(
+    [products] => Array
+        (
+            [0] => Array
+                (
+                    [product_id] => 3
+                    [quantity] => 270
+                    [unit_id] => 1
+                    [brand] => PAN-NET
+                    [code] => CJ688TPYL
+                    [description] => TX6 PLUS JACK MODULE WITH ENHANCED GIGA TX TERMINATION STYLE T567 A/B WIRING, RJ45 PATENT #RE38, 519 YELLOW
+                )
+
+        )
+
+    [posting_date] => 2025-03-27
+    [delivery_date] => 2025-03-27
+    [from_company_id] => 6
+    [to_company_id] => 6
+    [po_number] => 3
+    [reference_po] => 3
+    [dr_number] => 3
+)
+
+[27-Mar-2025 08:11:37 Europe/Berlin] Total Products Received: 1
+[27-Mar-2025 08:11:38 Europe/Berlin] Processing Product - Data: Array
+(
+    [product_id] => 3
+    [quantity] => 270
+    [unit_id] => 1
+    [brand] => PAN-NET
+    [code] => CJ688TPYL
+    [description] => TX6 PLUS JACK MODULE WITH ENHANCED GIGA TX TERMINATION STYLE T567 A/B WIRING, RJ45 PATENT #RE38, 519 YELLOW
+)
+
+[27-Mar-2025 08:11:38 Europe/Berlin] Product ID: 3 - Base Unit ID: 1
+[27-Mar-2025 08:11:38 Europe/Berlin] Skipping conversion for Product ID: 3 | Base Unit and Target Unit are the same.
+[27-Mar-2025 08:11:38 Europe/Berlin] No Computation Rule Found for Product ID: 3
+[27-Mar-2025 08:11:38 Europe/Berlin] Stock Processing - Product ID: 3 | Final Quantity to Update: 270
+[27-Mar-2025 08:12:13 Europe/Berlin] JSON data received: {"products":[{"product_id":"4","quantity":"94","unit_id":"1","brand":"PAN-NET","code":"CJ688TPBU","description":"TX6 PLUS JACK MODULE WITH ENHANCED GIGA TX TERMINATION STYLE T567 A/B WIRING, RJ45 PATENT #RE38, 519 BLUE"}],"posting_date":"2025-03-27","delivery_date":"2025-03-27","from_company_id":"6","to_company_id":"6","po_number":"4","reference_po":"4","dr_number":"4"}
+[27-Mar-2025 08:12:13 Europe/Berlin] Decoded data: Array
+(
+    [products] => Array
+        (
+            [0] => Array
+                (
+                    [product_id] => 4
+                    [quantity] => 94
+                    [unit_id] => 1
+                    [brand] => PAN-NET
+                    [code] => CJ688TPBU
+                    [description] => TX6 PLUS JACK MODULE WITH ENHANCED GIGA TX TERMINATION STYLE T567 A/B WIRING, RJ45 PATENT #RE38, 519 BLUE
+                )
+
+        )
+
+    [posting_date] => 2025-03-27
+    [delivery_date] => 2025-03-27
+    [from_company_id] => 6
+    [to_company_id] => 6
+    [po_number] => 4
+    [reference_po] => 4
+    [dr_number] => 4
+)
+
+[27-Mar-2025 08:12:13 Europe/Berlin] Total Products Received: 1
+[27-Mar-2025 08:12:13 Europe/Berlin] Processing Product - Data: Array
+(
+    [product_id] => 4
+    [quantity] => 94
+    [unit_id] => 1
+    [brand] => PAN-NET
+    [code] => CJ688TPBU
+    [description] => TX6 PLUS JACK MODULE WITH ENHANCED GIGA TX TERMINATION STYLE T567 A/B WIRING, RJ45 PATENT #RE38, 519 BLUE
+)
+
+[27-Mar-2025 08:12:13 Europe/Berlin] Product ID: 4 - Base Unit ID: 1
+[27-Mar-2025 08:12:13 Europe/Berlin] Skipping conversion for Product ID: 4 | Base Unit and Target Unit are the same.
+[27-Mar-2025 08:12:13 Europe/Berlin] No Computation Rule Found for Product ID: 4
+[27-Mar-2025 08:12:13 Europe/Berlin] Stock Processing - Product ID: 4 | Final Quantity to Update: 94
+[27-Mar-2025 08:13:06 Europe/Berlin] JSON data received: {"products":[{"product_id":"5","quantity":"51","unit_id":"1","brand":"PAN-NET","code":"CJ688TGBU","description":"TX6 PLUS JACK MODULE WITH ENHANCED GIGA TX TERMINATION STYLE T567 A/B WIRING, RJ45 PATENT #RE38, 519 BLUE"}],"posting_date":"2025-03-27","delivery_date":"2025-03-27","from_company_id":"6","to_company_id":"6","po_number":"5","reference_po":"5","dr_number":"5"}
+[27-Mar-2025 08:13:06 Europe/Berlin] Decoded data: Array
+(
+    [products] => Array
+        (
+            [0] => Array
+                (
+                    [product_id] => 5
+                    [quantity] => 51
+                    [unit_id] => 1
+                    [brand] => PAN-NET
+                    [code] => CJ688TGBU
+                    [description] => TX6 PLUS JACK MODULE WITH ENHANCED GIGA TX TERMINATION STYLE T567 A/B WIRING, RJ45 PATENT #RE38, 519 BLUE
+                )
+
+        )
+
+    [posting_date] => 2025-03-27
+    [delivery_date] => 2025-03-27
+    [from_company_id] => 6
+    [to_company_id] => 6
+    [po_number] => 5
+    [reference_po] => 5
+    [dr_number] => 5
+)
+
+[27-Mar-2025 08:13:06 Europe/Berlin] Total Products Received: 1
+[27-Mar-2025 08:13:06 Europe/Berlin] Processing Product - Data: Array
+(
+    [product_id] => 5
+    [quantity] => 51
+    [unit_id] => 1
+    [brand] => PAN-NET
+    [code] => CJ688TGBU
+    [description] => TX6 PLUS JACK MODULE WITH ENHANCED GIGA TX TERMINATION STYLE T567 A/B WIRING, RJ45 PATENT #RE38, 519 BLUE
+)
+
+[27-Mar-2025 08:13:06 Europe/Berlin] Product ID: 5 - Base Unit ID: 1
+[27-Mar-2025 08:13:06 Europe/Berlin] Skipping conversion for Product ID: 5 | Base Unit and Target Unit are the same.
+[27-Mar-2025 08:13:06 Europe/Berlin] No Computation Rule Found for Product ID: 5
+[27-Mar-2025 08:13:06 Europe/Berlin] Stock Processing - Product ID: 5 | Final Quantity to Update: 51
+[27-Mar-2025 08:14:25 Europe/Berlin] JSON data received: {"products":[{"product_id":"6","quantity":"56","unit_id":"1","brand":"PAN-NET","code":"CJ688TGRD","description":"TX6 PLUS JACK MODULE WITH ENHANCED GIGA TX TERMINATION STYLE T567 A/B WIRING, RJ45 PATENT #RE38, RED"}],"posting_date":"2025-03-27","delivery_date":"2025-03-27","from_company_id":"6","to_company_id":"6","po_number":"6","reference_po":"6","dr_number":"6"}
+[27-Mar-2025 08:14:25 Europe/Berlin] Decoded data: Array
+(
+    [products] => Array
+        (
+            [0] => Array
+                (
+                    [product_id] => 6
+                    [quantity] => 56
+                    [unit_id] => 1
+                    [brand] => PAN-NET
+                    [code] => CJ688TGRD
+                    [description] => TX6 PLUS JACK MODULE WITH ENHANCED GIGA TX TERMINATION STYLE T567 A/B WIRING, RJ45 PATENT #RE38, RED
+                )
+
+        )
+
+    [posting_date] => 2025-03-27
+    [delivery_date] => 2025-03-27
+    [from_company_id] => 6
+    [to_company_id] => 6
+    [po_number] => 6
+    [reference_po] => 6
+    [dr_number] => 6
+)
+
+[27-Mar-2025 08:14:25 Europe/Berlin] Total Products Received: 1
+[27-Mar-2025 08:14:26 Europe/Berlin] Processing Product - Data: Array
+(
+    [product_id] => 6
+    [quantity] => 56
+    [unit_id] => 1
+    [brand] => PAN-NET
+    [code] => CJ688TGRD
+    [description] => TX6 PLUS JACK MODULE WITH ENHANCED GIGA TX TERMINATION STYLE T567 A/B WIRING, RJ45 PATENT #RE38, RED
+)
+
+[27-Mar-2025 08:14:26 Europe/Berlin] Product ID: 6 - Base Unit ID: 1
+[27-Mar-2025 08:14:26 Europe/Berlin] Skipping conversion for Product ID: 6 | Base Unit and Target Unit are the same.
+[27-Mar-2025 08:14:26 Europe/Berlin] No Computation Rule Found for Product ID: 6
+[27-Mar-2025 08:14:26 Europe/Berlin] Stock Processing - Product ID: 6 | Final Quantity to Update: 56
+[27-Mar-2025 08:15:02 Europe/Berlin] JSON data received: {"products":[{"product_id":"7","quantity":"2","unit_id":"1","brand":"PAN-NET","code":"CJ688TGIW","description":"TX6 PLUS JACK MODULE WITH ENHANCED GIGA TX TERMINATION STYLE T567 A/B WIRING, RJ45 PATENT #RE38, WHITE"}],"posting_date":"2025-03-27","delivery_date":"2025-03-27","from_company_id":"6","to_company_id":"6","po_number":"7","reference_po":"7","dr_number":"7"}
+[27-Mar-2025 08:15:02 Europe/Berlin] Decoded data: Array
+(
+    [products] => Array
+        (
+            [0] => Array
+                (
+                    [product_id] => 7
+                    [quantity] => 2
+                    [unit_id] => 1
+                    [brand] => PAN-NET
+                    [code] => CJ688TGIW
+                    [description] => TX6 PLUS JACK MODULE WITH ENHANCED GIGA TX TERMINATION STYLE T567 A/B WIRING, RJ45 PATENT #RE38, WHITE
+                )
+
+        )
+
+    [posting_date] => 2025-03-27
+    [delivery_date] => 2025-03-27
+    [from_company_id] => 6
+    [to_company_id] => 6
+    [po_number] => 7
+    [reference_po] => 7
+    [dr_number] => 7
+)
+
+[27-Mar-2025 08:15:02 Europe/Berlin] Total Products Received: 1
+[27-Mar-2025 08:15:02 Europe/Berlin] Processing Product - Data: Array
+(
+    [product_id] => 7
+    [quantity] => 2
+    [unit_id] => 1
+    [brand] => PAN-NET
+    [code] => CJ688TGIW
+    [description] => TX6 PLUS JACK MODULE WITH ENHANCED GIGA TX TERMINATION STYLE T567 A/B WIRING, RJ45 PATENT #RE38, WHITE
+)
+
+[27-Mar-2025 08:15:02 Europe/Berlin] Product ID: 7 - Base Unit ID: 1
+[27-Mar-2025 08:15:02 Europe/Berlin] Skipping conversion for Product ID: 7 | Base Unit and Target Unit are the same.
+[27-Mar-2025 08:15:02 Europe/Berlin] No Computation Rule Found for Product ID: 7
+[27-Mar-2025 08:15:02 Europe/Berlin] Stock Processing - Product ID: 7 | Final Quantity to Update: 2
+[27-Mar-2025 08:15:58 Europe/Berlin] JSON data received: {"products":[{"product_id":"8","quantity":"2","unit_id":"1","brand":"PANE-NET","code":"CJ688TPRD","description":"TX6 PLUS JACK MODULE WITH ENHANCED GIGA TX TERMINATION STYLE T567 A/B WIRING, RJ45 PATENT #RE38, RED"}],"posting_date":"2025-03-27","delivery_date":"2025-03-27","from_company_id":"6","to_company_id":"6","po_number":"8","reference_po":"8","dr_number":"8"}
+[27-Mar-2025 08:15:58 Europe/Berlin] Decoded data: Array
+(
+    [products] => Array
+        (
+            [0] => Array
+                (
+                    [product_id] => 8
+                    [quantity] => 2
+                    [unit_id] => 1
+                    [brand] => PANE-NET
+                    [code] => CJ688TPRD
+                    [description] => TX6 PLUS JACK MODULE WITH ENHANCED GIGA TX TERMINATION STYLE T567 A/B WIRING, RJ45 PATENT #RE38, RED
+                )
+
+        )
+
+    [posting_date] => 2025-03-27
+    [delivery_date] => 2025-03-27
+    [from_company_id] => 6
+    [to_company_id] => 6
+    [po_number] => 8
+    [reference_po] => 8
+    [dr_number] => 8
+)
+
+[27-Mar-2025 08:15:58 Europe/Berlin] Total Products Received: 1
+[27-Mar-2025 08:15:59 Europe/Berlin] Processing Product - Data: Array
+(
+    [product_id] => 8
+    [quantity] => 2
+    [unit_id] => 1
+    [brand] => PANE-NET
+    [code] => CJ688TPRD
+    [description] => TX6 PLUS JACK MODULE WITH ENHANCED GIGA TX TERMINATION STYLE T567 A/B WIRING, RJ45 PATENT #RE38, RED
+)
+
+[27-Mar-2025 08:15:59 Europe/Berlin] Product ID: 8 - Base Unit ID: 1
+[27-Mar-2025 08:15:59 Europe/Berlin] Skipping conversion for Product ID: 8 | Base Unit and Target Unit are the same.
+[27-Mar-2025 08:15:59 Europe/Berlin] No Computation Rule Found for Product ID: 8
+[27-Mar-2025 08:15:59 Europe/Berlin] Stock Processing - Product ID: 8 | Final Quantity to Update: 2
+[27-Mar-2025 08:16:31 Europe/Berlin] JSON data received: {"products":[{"product_id":"9","quantity":"2","unit_id":"1","brand":"PAN-NET","code":"CJ688TPIU","description":"TX6 PLUS JACK MODULE WITH ENHANCED GIGA TX TERMINATION STYLE T567 A/B WIRING, RJ45 PATENT #RE38, WHITE"}],"posting_date":"2025-03-27","delivery_date":"2025-03-27","from_company_id":"6","to_company_id":"6","po_number":"9","reference_po":"9","dr_number":"9"}
+[27-Mar-2025 08:16:31 Europe/Berlin] Decoded data: Array
+(
+    [products] => Array
+        (
+            [0] => Array
+                (
+                    [product_id] => 9
+                    [quantity] => 2
+                    [unit_id] => 1
+                    [brand] => PAN-NET
+                    [code] => CJ688TPIU
+                    [description] => TX6 PLUS JACK MODULE WITH ENHANCED GIGA TX TERMINATION STYLE T567 A/B WIRING, RJ45 PATENT #RE38, WHITE
+                )
+
+        )
+
+    [posting_date] => 2025-03-27
+    [delivery_date] => 2025-03-27
+    [from_company_id] => 6
+    [to_company_id] => 6
+    [po_number] => 9
+    [reference_po] => 9
+    [dr_number] => 9
+)
+
+[27-Mar-2025 08:16:31 Europe/Berlin] Total Products Received: 1
+[27-Mar-2025 08:16:31 Europe/Berlin] Processing Product - Data: Array
+(
+    [product_id] => 9
+    [quantity] => 2
+    [unit_id] => 1
+    [brand] => PAN-NET
+    [code] => CJ688TPIU
+    [description] => TX6 PLUS JACK MODULE WITH ENHANCED GIGA TX TERMINATION STYLE T567 A/B WIRING, RJ45 PATENT #RE38, WHITE
+)
+
+[27-Mar-2025 08:16:31 Europe/Berlin] Product ID: 9 - Base Unit ID: 1
+[27-Mar-2025 08:16:31 Europe/Berlin] Skipping conversion for Product ID: 9 | Base Unit and Target Unit are the same.
+[27-Mar-2025 08:16:31 Europe/Berlin] No Computation Rule Found for Product ID: 9
+[27-Mar-2025 08:16:31 Europe/Berlin] Stock Processing - Product ID: 9 | Final Quantity to Update: 2
+[27-Mar-2025 08:17:08 Europe/Berlin] JSON data received: {"products":[{"product_id":"10","quantity":"30","unit_id":"1","brand":"PAN-NET","code":"CJ5E88TGBU","description":"TX6 PLUS JACK MODULE WITH ENHANCED GIGA TX TERMINATION STYLE T567 A/B WIRING, RJ45 PATENT #RE38, BLUE"}],"posting_date":"2025-03-27","delivery_date":"2025-03-27","from_company_id":"6","to_company_id":"6","po_number":"10","reference_po":"10","dr_number":"10"}
+[27-Mar-2025 08:17:08 Europe/Berlin] Decoded data: Array
+(
+    [products] => Array
+        (
+            [0] => Array
+                (
+                    [product_id] => 10
+                    [quantity] => 30
+                    [unit_id] => 1
+                    [brand] => PAN-NET
+                    [code] => CJ5E88TGBU
+                    [description] => TX6 PLUS JACK MODULE WITH ENHANCED GIGA TX TERMINATION STYLE T567 A/B WIRING, RJ45 PATENT #RE38, BLUE
+                )
+
+        )
+
+    [posting_date] => 2025-03-27
+    [delivery_date] => 2025-03-27
+    [from_company_id] => 6
+    [to_company_id] => 6
+    [po_number] => 10
+    [reference_po] => 10
+    [dr_number] => 10
+)
+
+[27-Mar-2025 08:17:08 Europe/Berlin] Total Products Received: 1
+[27-Mar-2025 08:17:08 Europe/Berlin] Processing Product - Data: Array
+(
+    [product_id] => 10
+    [quantity] => 30
+    [unit_id] => 1
+    [brand] => PAN-NET
+    [code] => CJ5E88TGBU
+    [description] => TX6 PLUS JACK MODULE WITH ENHANCED GIGA TX TERMINATION STYLE T567 A/B WIRING, RJ45 PATENT #RE38, BLUE
+)
+
+[27-Mar-2025 08:17:08 Europe/Berlin] Product ID: 10 - Base Unit ID: 1
+[27-Mar-2025 08:17:08 Europe/Berlin] Skipping conversion for Product ID: 10 | Base Unit and Target Unit are the same.
+[27-Mar-2025 08:17:08 Europe/Berlin] No Computation Rule Found for Product ID: 10
+[27-Mar-2025 08:17:08 Europe/Berlin] Stock Processing - Product ID: 10 | Final Quantity to Update: 30
+[27-Mar-2025 08:18:05 Europe/Berlin] JSON data received: {"products":[{"product_id":"11","quantity":"30","unit_id":"1","brand":"PAN-NET","code":"CFP1IW","description":"MINI - COM FACEPLATE CLASSIC SERIES SINGLE GANG 1 MODULE SPACE"}],"posting_date":"2025-03-27","delivery_date":"2025-03-27","from_company_id":"6","to_company_id":"6","po_number":"11","reference_po":"11","dr_number":"11"}
+[27-Mar-2025 08:18:05 Europe/Berlin] Decoded data: Array
+(
+    [products] => Array
+        (
+            [0] => Array
+                (
+                    [product_id] => 11
+                    [quantity] => 30
+                    [unit_id] => 1
+                    [brand] => PAN-NET
+                    [code] => CFP1IW
+                    [description] => MINI - COM FACEPLATE CLASSIC SERIES SINGLE GANG 1 MODULE SPACE
+                )
+
+        )
+
+    [posting_date] => 2025-03-27
+    [delivery_date] => 2025-03-27
+    [from_company_id] => 6
+    [to_company_id] => 6
+    [po_number] => 11
+    [reference_po] => 11
+    [dr_number] => 11
+)
+
+[27-Mar-2025 08:18:05 Europe/Berlin] Total Products Received: 1
+[27-Mar-2025 08:18:05 Europe/Berlin] Processing Product - Data: Array
+(
+    [product_id] => 11
+    [quantity] => 30
+    [unit_id] => 1
+    [brand] => PAN-NET
+    [code] => CFP1IW
+    [description] => MINI - COM FACEPLATE CLASSIC SERIES SINGLE GANG 1 MODULE SPACE
+)
+
+[27-Mar-2025 08:18:05 Europe/Berlin] Product ID: 11 - Base Unit ID: 1
+[27-Mar-2025 08:18:05 Europe/Berlin] Skipping conversion for Product ID: 11 | Base Unit and Target Unit are the same.
+[27-Mar-2025 08:18:05 Europe/Berlin] No Computation Rule Found for Product ID: 11
+[27-Mar-2025 08:18:05 Europe/Berlin] Stock Processing - Product ID: 11 | Final Quantity to Update: 30
+[27-Mar-2025 08:19:07 Europe/Berlin] JSON data received: {"products":[{"product_id":"12","quantity":"153","unit_id":"1","brand":"PAN-NET","code":"CFP2IW","description":"MINI - COM FACEPLATE CLASSIC SERIES SINGLE GANG MODULE SPACE"}],"posting_date":"2025-03-27","delivery_date":"2025-03-27","from_company_id":"6","to_company_id":"6","po_number":"12","reference_po":"12","dr_number":"12"}
+[27-Mar-2025 08:19:07 Europe/Berlin] Decoded data: Array
+(
+    [products] => Array
+        (
+            [0] => Array
+                (
+                    [product_id] => 12
+                    [quantity] => 153
+                    [unit_id] => 1
+                    [brand] => PAN-NET
+                    [code] => CFP2IW
+                    [description] => MINI - COM FACEPLATE CLASSIC SERIES SINGLE GANG MODULE SPACE
+                )
+
+        )
+
+    [posting_date] => 2025-03-27
+    [delivery_date] => 2025-03-27
+    [from_company_id] => 6
+    [to_company_id] => 6
+    [po_number] => 12
+    [reference_po] => 12
+    [dr_number] => 12
+)
+
+[27-Mar-2025 08:19:07 Europe/Berlin] Total Products Received: 1
+[27-Mar-2025 08:19:07 Europe/Berlin] Processing Product - Data: Array
+(
+    [product_id] => 12
+    [quantity] => 153
+    [unit_id] => 1
+    [brand] => PAN-NET
+    [code] => CFP2IW
+    [description] => MINI - COM FACEPLATE CLASSIC SERIES SINGLE GANG MODULE SPACE
+)
+
+[27-Mar-2025 08:19:07 Europe/Berlin] Product ID: 12 - Base Unit ID: 1
+[27-Mar-2025 08:19:07 Europe/Berlin] Skipping conversion for Product ID: 12 | Base Unit and Target Unit are the same.
+[27-Mar-2025 08:19:07 Europe/Berlin] No Computation Rule Found for Product ID: 12
+[27-Mar-2025 08:19:07 Europe/Berlin] Stock Processing - Product ID: 12 | Final Quantity to Update: 153
+[27-Mar-2025 08:19:44 Europe/Berlin] JSON data received: {"products":[{"product_id":"13","quantity":"11","unit_id":"1","brand":"PAN-NET","code":"CPFP4IW","description":"MINI - COM FACEPLATE CLASSIC SERIES SINGLE GANG 4 MODULE SPACE"}],"posting_date":"2025-03-27","delivery_date":"2025-03-27","from_company_id":"6","to_company_id":"6","po_number":"13","reference_po":"13","dr_number":"13"}
+[27-Mar-2025 08:19:44 Europe/Berlin] Decoded data: Array
+(
+    [products] => Array
+        (
+            [0] => Array
+                (
+                    [product_id] => 13
+                    [quantity] => 11
+                    [unit_id] => 1
+                    [brand] => PAN-NET
+                    [code] => CPFP4IW
+                    [description] => MINI - COM FACEPLATE CLASSIC SERIES SINGLE GANG 4 MODULE SPACE
+                )
+
+        )
+
+    [posting_date] => 2025-03-27
+    [delivery_date] => 2025-03-27
+    [from_company_id] => 6
+    [to_company_id] => 6
+    [po_number] => 13
+    [reference_po] => 13
+    [dr_number] => 13
+)
+
+[27-Mar-2025 08:19:44 Europe/Berlin] Total Products Received: 1
+[27-Mar-2025 08:19:44 Europe/Berlin] Processing Product - Data: Array
+(
+    [product_id] => 13
+    [quantity] => 11
+    [unit_id] => 1
+    [brand] => PAN-NET
+    [code] => CPFP4IW
+    [description] => MINI - COM FACEPLATE CLASSIC SERIES SINGLE GANG 4 MODULE SPACE
+)
+
+[27-Mar-2025 08:19:44 Europe/Berlin] Product ID: 13 - Base Unit ID: 1
+[27-Mar-2025 08:19:44 Europe/Berlin] Skipping conversion for Product ID: 13 | Base Unit and Target Unit are the same.
+[27-Mar-2025 08:19:44 Europe/Berlin] No Computation Rule Found for Product ID: 13
+[27-Mar-2025 08:19:44 Europe/Berlin] Stock Processing - Product ID: 13 | Final Quantity to Update: 11
+[27-Mar-2025 08:20:17 Europe/Berlin] JSON data received: {"products":[{"product_id":"14","quantity":"49","unit_id":"1","brand":"PAN-NET","code":"CFPE2WHY","description":"MINI - COM FACEPLATE C EXECUTIVE SERIES SINGLE GANG 2 MODULE SPACE"}],"posting_date":"2025-03-27","delivery_date":"2025-03-27","from_company_id":"6","to_company_id":"6","po_number":"14","reference_po":"14","dr_number":"14"}
+[27-Mar-2025 08:20:17 Europe/Berlin] Decoded data: Array
+(
+    [products] => Array
+        (
+            [0] => Array
+                (
+                    [product_id] => 14
+                    [quantity] => 49
+                    [unit_id] => 1
+                    [brand] => PAN-NET
+                    [code] => CFPE2WHY
+                    [description] => MINI - COM FACEPLATE C EXECUTIVE SERIES SINGLE GANG 2 MODULE SPACE
+                )
+
+        )
+
+    [posting_date] => 2025-03-27
+    [delivery_date] => 2025-03-27
+    [from_company_id] => 6
+    [to_company_id] => 6
+    [po_number] => 14
+    [reference_po] => 14
+    [dr_number] => 14
+)
+
+[27-Mar-2025 08:20:17 Europe/Berlin] Total Products Received: 1
+[27-Mar-2025 08:20:17 Europe/Berlin] Processing Product - Data: Array
+(
+    [product_id] => 14
+    [quantity] => 49
+    [unit_id] => 1
+    [brand] => PAN-NET
+    [code] => CFPE2WHY
+    [description] => MINI - COM FACEPLATE C EXECUTIVE SERIES SINGLE GANG 2 MODULE SPACE
+)
+
+[27-Mar-2025 08:20:17 Europe/Berlin] Product ID: 14 - Base Unit ID: 1
+[27-Mar-2025 08:20:17 Europe/Berlin] Skipping conversion for Product ID: 14 | Base Unit and Target Unit are the same.
+[27-Mar-2025 08:20:17 Europe/Berlin] No Computation Rule Found for Product ID: 14
+[27-Mar-2025 08:20:17 Europe/Berlin] Stock Processing - Product ID: 14 | Final Quantity to Update: 49
+[27-Mar-2025 08:28:01 Europe/Berlin] JSON data received: {"products":[{"product_id":"15","quantity":"20","unit_id":"1","brand":"PAN-NET","code":"CFPE6WHY","description":"MINI - COM FACEPLATE EXECUTIVE SERIES SINGLE GANG 8 MODULE SPACE"},{"product_id":"16","quantity":"66","unit_id":"1","brand":"PANDUIT","code":"FX1BN1NNNSNM001","description":"OM3 MULTIMODE PATCH CORD - 1FIBER SIMPLEX LC TO PIGTAIL - STD 1L 900MM BUFFERED FIBER"},{"product_id":"17","quantity":"60","unit_id":"1","brand":"PAN-NET","code":"UTP28C43MBU","description":"CATE5E PERFORMANCE UTP BATCH CORD T567A, CM/LSZH, 28 AWG STRANDED BLUE"},{"product_id":"18","quantity":"9","unit_id":"1","brand":"PAN-NET","code":"UTP28CHZMRD","description":"CAT5E PERFORMANCE UTP PATCH CORD T568A, CM/LSZH, 28AWG STRANDED RED"},{"product_id":"19","quantity":"150","unit_id":"1","brand":"PAN-NET","code":"UTPSP3MBUY","description":"TX6 PLUS CABLE UTP PATCH CORD T568B, CM, 24 AWG STRANDED BLUE"},{"product_id":"20","quantity":"7","unit_id":"1","brand":"PAN-NET","code":"CPPLZ4WMBLY","description":"MINI COM MODULAR PATCH PANEL SUPPLIED WITH 6 CFFPL TYPE SWAP IN FACEPLATE W/ LABLES"},{"product_id":"21","quantity":"1","unit_id":"1","brand":"PANE-NET","code":"CFAPPBL1A","description":"FIBER ADAPTER PATCH PANEL ANGLED 1 RV FOR FMT1 A."},{"product_id":"22","quantity":"117","unit_id":"1","brand":"COMMSCOPE","code":"1-1375055-3","description":"NET CONNECT JACK, SL110, RJ45, CAT6, A. WHITE"},{"product_id":"23","quantity":"2","unit_id":"1","brand":"COMMSCOPE","code":"1375055-1","description":"NET CONNECT JACK, SL110, RJ45M CAT6, L. ALD"},{"product_id":"24","quantity":"4","unit_id":"1","brand":"COMMSCOPE","code":"1-1375191-1","description":"SL SERIES RJ45 JACK, CAT5E 568 A/B, A. WHITE"},{"product_id":"25","quantity":"58","unit_id":"1","brand":"COMMSCOPE","code":"2-1427030-2","description":"FACEPLATE KIT SHUTTER, 2P, LABEL"},{"product_id":"26","quantity":"25","unit_id":"1","brand":"COMMSCOPE","code":"2-1427030-1","description":"FACEPLATE KIT, SHUTTER, 1P, LABEL"},{"product_id":"27","quantity":"19","unit_id":"1","brand":"COMMSCOPE","code":"272368-1","description":"FACEPLATE KIT, SHUTTER, 1P"},{"product_id":"28","quantity":"11","unit_id":"1","brand":"COMMSCOPE","code":"2111011-1","description":"FACEPLATE, SINGLE GANG 4 PORT LT. ALMOND"},{"product_id":"29","quantity":"6","unit_id":"1","brand":"COMMSCOPE","code":"1375055-2","description":"NET CONNECT JACK, SL110, RJ45, CAT6, BLACK"},{"product_id":"30","quantity":"37","unit_id":"1","brand":"COMMSCOPE","code":"NPC06UVDB-RD007F","description":"NETCONNECT NPC CAT6, UTP, CM, RD, 7FT"},{"product_id":"31","quantity":"185","unit_id":"1","brand":"COMMSCOPE","code":"NPC06UVDB-RD0010F","description":"NETCONNECT CAT6, UTP, CM, RD, 10FT"},{"product_id":"32","quantity":"18","unit_id":"1","brand":"COMMSCOPE","code":"CO155D2-07M002","description":"CO1, CAT5E, UTP, CM, RED, 2M"},{"product_id":"33","quantity":"9","unit_id":"1","brand":"COMMSCOPE","code":"760237024","description":"NFP-6-DM-1V-24 PATCH PANEL"},{"product_id":"34","quantity":"4","unit_id":"1","brand":"COMMSCOPE","code":"760180000","description":"CAT5E 24 PORT PATCH PANEL"},{"product_id":"35","quantity":"6","unit_id":"1","brand":"COMMSCOPE","code":"760237040","description":"CPP-URDM-SL-1U-24 COMM CKF ACL"},{"product_id":"36","quantity":"4","unit_id":"1","brand":"COMMSCOPE","code":"760241725","description":"1V FIBER OPTIC PANEL SUPPORT 3 ADP PLATES"},{"product_id":"37","quantity":"2","unit_id":"1","brand":"COMMSCOPE","code":"760241652","description":"1V PANEL 12LC DUPL MM"},{"product_id":"38","quantity":"2","unit_id":"1","brand":"COMMSCOPE","code":"1859532-2","description":"C.A, MOD PLUG, 28 AWG, UTP, CG, 2M, BLUE"},{"product_id":"39","quantity":"60","unit_id":"1","brand":"COMMSCOPE","code":"FBXLCUC11 - MXF003","description":"PIGTAIL, RISER, SBJ, LS, 0.9MM, LC/UC, AQ, FT003"}],"posting_date":"2025-03-27","delivery_date":"2025-03-27","from_company_id":"6","to_company_id":"6","po_number":"15","reference_po":"15","dr_number":"15"}
+[27-Mar-2025 08:28:01 Europe/Berlin] Decoded data: Array
+(
+    [products] => Array
+        (
+            [0] => Array
+                (
+                    [product_id] => 15
+                    [quantity] => 20
+                    [unit_id] => 1
+                    [brand] => PAN-NET
+                    [code] => CFPE6WHY
+                    [description] => MINI - COM FACEPLATE EXECUTIVE SERIES SINGLE GANG 8 MODULE SPACE
+                )
+
+            [1] => Array
+                (
+                    [product_id] => 16
+                    [quantity] => 66
+                    [unit_id] => 1
+                    [brand] => PANDUIT
+                    [code] => FX1BN1NNNSNM001
+                    [description] => OM3 MULTIMODE PATCH CORD - 1FIBER SIMPLEX LC TO PIGTAIL - STD 1L 900MM BUFFERED FIBER
+                )
+
+            [2] => Array
+                (
+                    [product_id] => 17
+                    [quantity] => 60
+                    [unit_id] => 1
+                    [brand] => PAN-NET
+                    [code] => UTP28C43MBU
+                    [description] => CATE5E PERFORMANCE UTP BATCH CORD T567A, CM/LSZH, 28 AWG STRANDED BLUE
+                )
+
+            [3] => Array
+                (
+                    [product_id] => 18
+                    [quantity] => 9
+                    [unit_id] => 1
+                    [brand] => PAN-NET
+                    [code] => UTP28CHZMRD
+                    [description] => CAT5E PERFORMANCE UTP PATCH CORD T568A, CM/LSZH, 28AWG STRANDED RED
+                )
+
+            [4] => Array
+                (
+                    [product_id] => 19
+                    [quantity] => 150
+                    [unit_id] => 1
+                    [brand] => PAN-NET
+                    [code] => UTPSP3MBUY
+                    [description] => TX6 PLUS CABLE UTP PATCH CORD T568B, CM, 24 AWG STRANDED BLUE
+                )
+
+            [5] => Array
+                (
+                    [product_id] => 20
+                    [quantity] => 7
+                    [unit_id] => 1
+                    [brand] => PAN-NET
+                    [code] => CPPLZ4WMBLY
+                    [description] => MINI COM MODULAR PATCH PANEL SUPPLIED WITH 6 CFFPL TYPE SWAP IN FACEPLATE W/ LABLES
+                )
+
+            [6] => Array
+                (
+                    [product_id] => 21
+                    [quantity] => 1
+                    [unit_id] => 1
+                    [brand] => PANE-NET
+                    [code] => CFAPPBL1A
+                    [description] => FIBER ADAPTER PATCH PANEL ANGLED 1 RV FOR FMT1 A.
+                )
+
+            [7] => Array
+                (
+                    [product_id] => 22
+                    [quantity] => 117
+                    [unit_id] => 1
+                    [brand] => COMMSCOPE
+                    [code] => 1-1375055-3
+                    [description] => NET CONNECT JACK, SL110, RJ45, CAT6, A. WHITE
+                )
+
+            [8] => Array
+                (
+                    [product_id] => 23
+                    [quantity] => 2
+                    [unit_id] => 1
+                    [brand] => COMMSCOPE
+                    [code] => 1375055-1
+                    [description] => NET CONNECT JACK, SL110, RJ45M CAT6, L. ALD
+                )
+
+            [9] => Array
+                (
+                    [product_id] => 24
+                    [quantity] => 4
+                    [unit_id] => 1
+                    [brand] => COMMSCOPE
+                    [code] => 1-1375191-1
+                    [description] => SL SERIES RJ45 JACK, CAT5E 568 A/B, A. WHITE
+                )
+
+            [10] => Array
+                (
+                    [product_id] => 25
+                    [quantity] => 58
+                    [unit_id] => 1
+                    [brand] => COMMSCOPE
+                    [code] => 2-1427030-2
+                    [description] => FACEPLATE KIT SHUTTER, 2P, LABEL
+                )
+
+            [11] => Array
+                (
+                    [product_id] => 26
+                    [quantity] => 25
+                    [unit_id] => 1
+                    [brand] => COMMSCOPE
+                    [code] => 2-1427030-1
+                    [description] => FACEPLATE KIT, SHUTTER, 1P, LABEL
+                )
+
+            [12] => Array
+                (
+                    [product_id] => 27
+                    [quantity] => 19
+                    [unit_id] => 1
+                    [brand] => COMMSCOPE
+                    [code] => 272368-1
+                    [description] => FACEPLATE KIT, SHUTTER, 1P
+                )
+
+            [13] => Array
+                (
+                    [product_id] => 28
+                    [quantity] => 11
+                    [unit_id] => 1
+                    [brand] => COMMSCOPE
+                    [code] => 2111011-1
+                    [description] => FACEPLATE, SINGLE GANG 4 PORT LT. ALMOND
+                )
+
+            [14] => Array
+                (
+                    [product_id] => 29
+                    [quantity] => 6
+                    [unit_id] => 1
+                    [brand] => COMMSCOPE
+                    [code] => 1375055-2
+                    [description] => NET CONNECT JACK, SL110, RJ45, CAT6, BLACK
+                )
+
+            [15] => Array
+                (
+                    [product_id] => 30
+                    [quantity] => 37
+                    [unit_id] => 1
+                    [brand] => COMMSCOPE
+                    [code] => NPC06UVDB-RD007F
+                    [description] => NETCONNECT NPC CAT6, UTP, CM, RD, 7FT
+                )
+
+            [16] => Array
+                (
+                    [product_id] => 31
+                    [quantity] => 185
+                    [unit_id] => 1
+                    [brand] => COMMSCOPE
+                    [code] => NPC06UVDB-RD0010F
+                    [description] => NETCONNECT CAT6, UTP, CM, RD, 10FT
+                )
+
+            [17] => Array
+                (
+                    [product_id] => 32
+                    [quantity] => 18
+                    [unit_id] => 1
+                    [brand] => COMMSCOPE
+                    [code] => CO155D2-07M002
+                    [description] => CO1, CAT5E, UTP, CM, RED, 2M
+                )
+
+            [18] => Array
+                (
+                    [product_id] => 33
+                    [quantity] => 9
+                    [unit_id] => 1
+                    [brand] => COMMSCOPE
+                    [code] => 760237024
+                    [description] => NFP-6-DM-1V-24 PATCH PANEL
+                )
+
+            [19] => Array
+                (
+                    [product_id] => 34
+                    [quantity] => 4
+                    [unit_id] => 1
+                    [brand] => COMMSCOPE
+                    [code] => 760180000
+                    [description] => CAT5E 24 PORT PATCH PANEL
+                )
+
+            [20] => Array
+                (
+                    [product_id] => 35
+                    [quantity] => 6
+                    [unit_id] => 1
+                    [brand] => COMMSCOPE
+                    [code] => 760237040
+                    [description] => CPP-URDM-SL-1U-24 COMM CKF ACL
+                )
+
+            [21] => Array
+                (
+                    [product_id] => 36
+                    [quantity] => 4
+                    [unit_id] => 1
+                    [brand] => COMMSCOPE
+                    [code] => 760241725
+                    [description] => 1V FIBER OPTIC PANEL SUPPORT 3 ADP PLATES
+                )
+
+            [22] => Array
+                (
+                    [product_id] => 37
+                    [quantity] => 2
+                    [unit_id] => 1
+                    [brand] => COMMSCOPE
+                    [code] => 760241652
+                    [description] => 1V PANEL 12LC DUPL MM
+                )
+
+            [23] => Array
+                (
+                    [product_id] => 38
+                    [quantity] => 2
+                    [unit_id] => 1
+                    [brand] => COMMSCOPE
+                    [code] => 1859532-2
+                    [description] => C.A, MOD PLUG, 28 AWG, UTP, CG, 2M, BLUE
+                )
+
+            [24] => Array
+                (
+                    [product_id] => 39
+                    [quantity] => 60
+                    [unit_id] => 1
+                    [brand] => COMMSCOPE
+                    [code] => FBXLCUC11 - MXF003
+                    [description] => PIGTAIL, RISER, SBJ, LS, 0.9MM, LC/UC, AQ, FT003
+                )
+
+        )
+
+    [posting_date] => 2025-03-27
+    [delivery_date] => 2025-03-27
+    [from_company_id] => 6
+    [to_company_id] => 6
+    [po_number] => 15
+    [reference_po] => 15
+    [dr_number] => 15
+)
+
+[27-Mar-2025 08:28:01 Europe/Berlin] Total Products Received: 25
+[27-Mar-2025 08:28:01 Europe/Berlin] Processing Product - Data: Array
+(
+    [product_id] => 15
+    [quantity] => 20
+    [unit_id] => 1
+    [brand] => PAN-NET
+    [code] => CFPE6WHY
+    [description] => MINI - COM FACEPLATE EXECUTIVE SERIES SINGLE GANG 8 MODULE SPACE
+)
+
+[27-Mar-2025 08:28:01 Europe/Berlin] Product ID: 15 - Base Unit ID: 1
+[27-Mar-2025 08:28:01 Europe/Berlin] Skipping conversion for Product ID: 15 | Base Unit and Target Unit are the same.
+[27-Mar-2025 08:28:01 Europe/Berlin] No Computation Rule Found for Product ID: 15
+[27-Mar-2025 08:28:01 Europe/Berlin] Stock Processing - Product ID: 15 | Final Quantity to Update: 20
+[27-Mar-2025 08:28:01 Europe/Berlin] Processing Product - Data: Array
+(
+    [product_id] => 16
+    [quantity] => 66
+    [unit_id] => 1
+    [brand] => PANDUIT
+    [code] => FX1BN1NNNSNM001
+    [description] => OM3 MULTIMODE PATCH CORD - 1FIBER SIMPLEX LC TO PIGTAIL - STD 1L 900MM BUFFERED FIBER
+)
+
+[27-Mar-2025 08:28:01 Europe/Berlin] Product ID: 16 - Base Unit ID: 1
+[27-Mar-2025 08:28:01 Europe/Berlin] Skipping conversion for Product ID: 16 | Base Unit and Target Unit are the same.
+[27-Mar-2025 08:28:01 Europe/Berlin] No Computation Rule Found for Product ID: 16
+[27-Mar-2025 08:28:01 Europe/Berlin] Stock Processing - Product ID: 16 | Final Quantity to Update: 66
+[27-Mar-2025 08:28:01 Europe/Berlin] Processing Product - Data: Array
+(
+    [product_id] => 17
+    [quantity] => 60
+    [unit_id] => 1
+    [brand] => PAN-NET
+    [code] => UTP28C43MBU
+    [description] => CATE5E PERFORMANCE UTP BATCH CORD T567A, CM/LSZH, 28 AWG STRANDED BLUE
+)
+
+[27-Mar-2025 08:28:01 Europe/Berlin] Product ID: 17 - Base Unit ID: 1
+[27-Mar-2025 08:28:01 Europe/Berlin] Skipping conversion for Product ID: 17 | Base Unit and Target Unit are the same.
+[27-Mar-2025 08:28:01 Europe/Berlin] No Computation Rule Found for Product ID: 17
+[27-Mar-2025 08:28:01 Europe/Berlin] Stock Processing - Product ID: 17 | Final Quantity to Update: 60
+[27-Mar-2025 08:28:01 Europe/Berlin] Processing Product - Data: Array
+(
+    [product_id] => 18
+    [quantity] => 9
+    [unit_id] => 1
+    [brand] => PAN-NET
+    [code] => UTP28CHZMRD
+    [description] => CAT5E PERFORMANCE UTP PATCH CORD T568A, CM/LSZH, 28AWG STRANDED RED
+)
+
+[27-Mar-2025 08:28:01 Europe/Berlin] Product ID: 18 - Base Unit ID: 1
+[27-Mar-2025 08:28:01 Europe/Berlin] Skipping conversion for Product ID: 18 | Base Unit and Target Unit are the same.
+[27-Mar-2025 08:28:01 Europe/Berlin] No Computation Rule Found for Product ID: 18
+[27-Mar-2025 08:28:01 Europe/Berlin] Stock Processing - Product ID: 18 | Final Quantity to Update: 9
+[27-Mar-2025 08:28:01 Europe/Berlin] Processing Product - Data: Array
+(
+    [product_id] => 19
+    [quantity] => 150
+    [unit_id] => 1
+    [brand] => PAN-NET
+    [code] => UTPSP3MBUY
+    [description] => TX6 PLUS CABLE UTP PATCH CORD T568B, CM, 24 AWG STRANDED BLUE
+)
+
+[27-Mar-2025 08:28:01 Europe/Berlin] Product ID: 19 - Base Unit ID: 1
+[27-Mar-2025 08:28:01 Europe/Berlin] Skipping conversion for Product ID: 19 | Base Unit and Target Unit are the same.
+[27-Mar-2025 08:28:01 Europe/Berlin] No Computation Rule Found for Product ID: 19
+[27-Mar-2025 08:28:01 Europe/Berlin] Stock Processing - Product ID: 19 | Final Quantity to Update: 150
+[27-Mar-2025 08:28:01 Europe/Berlin] Processing Product - Data: Array
+(
+    [product_id] => 20
+    [quantity] => 7
+    [unit_id] => 1
+    [brand] => PAN-NET
+    [code] => CPPLZ4WMBLY
+    [description] => MINI COM MODULAR PATCH PANEL SUPPLIED WITH 6 CFFPL TYPE SWAP IN FACEPLATE W/ LABLES
+)
+
+[27-Mar-2025 08:28:01 Europe/Berlin] Product ID: 20 - Base Unit ID: 1
+[27-Mar-2025 08:28:01 Europe/Berlin] Skipping conversion for Product ID: 20 | Base Unit and Target Unit are the same.
+[27-Mar-2025 08:28:01 Europe/Berlin] No Computation Rule Found for Product ID: 20
+[27-Mar-2025 08:28:01 Europe/Berlin] Stock Processing - Product ID: 20 | Final Quantity to Update: 7
+[27-Mar-2025 08:28:01 Europe/Berlin] Processing Product - Data: Array
+(
+    [product_id] => 21
+    [quantity] => 1
+    [unit_id] => 1
+    [brand] => PANE-NET
+    [code] => CFAPPBL1A
+    [description] => FIBER ADAPTER PATCH PANEL ANGLED 1 RV FOR FMT1 A.
+)
+
+[27-Mar-2025 08:28:01 Europe/Berlin] Product ID: 21 - Base Unit ID: 1
+[27-Mar-2025 08:28:01 Europe/Berlin] Skipping conversion for Product ID: 21 | Base Unit and Target Unit are the same.
+[27-Mar-2025 08:28:01 Europe/Berlin] No Computation Rule Found for Product ID: 21
+[27-Mar-2025 08:28:01 Europe/Berlin] Stock Processing - Product ID: 21 | Final Quantity to Update: 1
+[27-Mar-2025 08:28:01 Europe/Berlin] Processing Product - Data: Array
+(
+    [product_id] => 22
+    [quantity] => 117
+    [unit_id] => 1
+    [brand] => COMMSCOPE
+    [code] => 1-1375055-3
+    [description] => NET CONNECT JACK, SL110, RJ45, CAT6, A. WHITE
+)
+
+[27-Mar-2025 08:28:01 Europe/Berlin] Product ID: 22 - Base Unit ID: 1
+[27-Mar-2025 08:28:01 Europe/Berlin] Skipping conversion for Product ID: 22 | Base Unit and Target Unit are the same.
+[27-Mar-2025 08:28:01 Europe/Berlin] No Computation Rule Found for Product ID: 22
+[27-Mar-2025 08:28:01 Europe/Berlin] Stock Processing - Product ID: 22 | Final Quantity to Update: 117
+[27-Mar-2025 08:28:01 Europe/Berlin] Processing Product - Data: Array
+(
+    [product_id] => 23
+    [quantity] => 2
+    [unit_id] => 1
+    [brand] => COMMSCOPE
+    [code] => 1375055-1
+    [description] => NET CONNECT JACK, SL110, RJ45M CAT6, L. ALD
+)
+
+[27-Mar-2025 08:28:01 Europe/Berlin] Product ID: 23 - Base Unit ID: 1
+[27-Mar-2025 08:28:01 Europe/Berlin] Skipping conversion for Product ID: 23 | Base Unit and Target Unit are the same.
+[27-Mar-2025 08:28:01 Europe/Berlin] No Computation Rule Found for Product ID: 23
+[27-Mar-2025 08:28:01 Europe/Berlin] Stock Processing - Product ID: 23 | Final Quantity to Update: 2
+[27-Mar-2025 08:28:01 Europe/Berlin] Processing Product - Data: Array
+(
+    [product_id] => 24
+    [quantity] => 4
+    [unit_id] => 1
+    [brand] => COMMSCOPE
+    [code] => 1-1375191-1
+    [description] => SL SERIES RJ45 JACK, CAT5E 568 A/B, A. WHITE
+)
+
+[27-Mar-2025 08:28:01 Europe/Berlin] Product ID: 24 - Base Unit ID: 1
+[27-Mar-2025 08:28:01 Europe/Berlin] Skipping conversion for Product ID: 24 | Base Unit and Target Unit are the same.
+[27-Mar-2025 08:28:01 Europe/Berlin] No Computation Rule Found for Product ID: 24
+[27-Mar-2025 08:28:01 Europe/Berlin] Stock Processing - Product ID: 24 | Final Quantity to Update: 4
+[27-Mar-2025 08:28:01 Europe/Berlin] Processing Product - Data: Array
+(
+    [product_id] => 25
+    [quantity] => 58
+    [unit_id] => 1
+    [brand] => COMMSCOPE
+    [code] => 2-1427030-2
+    [description] => FACEPLATE KIT SHUTTER, 2P, LABEL
+)
+
+[27-Mar-2025 08:28:01 Europe/Berlin] Product ID: 25 - Base Unit ID: 1
+[27-Mar-2025 08:28:01 Europe/Berlin] Skipping conversion for Product ID: 25 | Base Unit and Target Unit are the same.
+[27-Mar-2025 08:28:01 Europe/Berlin] No Computation Rule Found for Product ID: 25
+[27-Mar-2025 08:28:01 Europe/Berlin] Stock Processing - Product ID: 25 | Final Quantity to Update: 58
+[27-Mar-2025 08:28:01 Europe/Berlin] Processing Product - Data: Array
+(
+    [product_id] => 26
+    [quantity] => 25
+    [unit_id] => 1
+    [brand] => COMMSCOPE
+    [code] => 2-1427030-1
+    [description] => FACEPLATE KIT, SHUTTER, 1P, LABEL
+)
+
+[27-Mar-2025 08:28:01 Europe/Berlin] Product ID: 26 - Base Unit ID: 1
+[27-Mar-2025 08:28:01 Europe/Berlin] Skipping conversion for Product ID: 26 | Base Unit and Target Unit are the same.
+[27-Mar-2025 08:28:01 Europe/Berlin] No Computation Rule Found for Product ID: 26
+[27-Mar-2025 08:28:01 Europe/Berlin] Stock Processing - Product ID: 26 | Final Quantity to Update: 25
+[27-Mar-2025 08:28:01 Europe/Berlin] Processing Product - Data: Array
+(
+    [product_id] => 27
+    [quantity] => 19
+    [unit_id] => 1
+    [brand] => COMMSCOPE
+    [code] => 272368-1
+    [description] => FACEPLATE KIT, SHUTTER, 1P
+)
+
+[27-Mar-2025 08:28:01 Europe/Berlin] Product ID: 27 - Base Unit ID: 1
+[27-Mar-2025 08:28:01 Europe/Berlin] Skipping conversion for Product ID: 27 | Base Unit and Target Unit are the same.
+[27-Mar-2025 08:28:01 Europe/Berlin] No Computation Rule Found for Product ID: 27
+[27-Mar-2025 08:28:01 Europe/Berlin] Stock Processing - Product ID: 27 | Final Quantity to Update: 19
+[27-Mar-2025 08:28:01 Europe/Berlin] Processing Product - Data: Array
+(
+    [product_id] => 28
+    [quantity] => 11
+    [unit_id] => 1
+    [brand] => COMMSCOPE
+    [code] => 2111011-1
+    [description] => FACEPLATE, SINGLE GANG 4 PORT LT. ALMOND
+)
+
+[27-Mar-2025 08:28:01 Europe/Berlin] Product ID: 28 - Base Unit ID: 1
+[27-Mar-2025 08:28:01 Europe/Berlin] Skipping conversion for Product ID: 28 | Base Unit and Target Unit are the same.
+[27-Mar-2025 08:28:01 Europe/Berlin] No Computation Rule Found for Product ID: 28
+[27-Mar-2025 08:28:01 Europe/Berlin] Stock Processing - Product ID: 28 | Final Quantity to Update: 11
+[27-Mar-2025 08:28:01 Europe/Berlin] Processing Product - Data: Array
+(
+    [product_id] => 29
+    [quantity] => 6
+    [unit_id] => 1
+    [brand] => COMMSCOPE
+    [code] => 1375055-2
+    [description] => NET CONNECT JACK, SL110, RJ45, CAT6, BLACK
+)
+
+[27-Mar-2025 08:28:01 Europe/Berlin] Product ID: 29 - Base Unit ID: 1
+[27-Mar-2025 08:28:01 Europe/Berlin] Skipping conversion for Product ID: 29 | Base Unit and Target Unit are the same.
+[27-Mar-2025 08:28:01 Europe/Berlin] No Computation Rule Found for Product ID: 29
+[27-Mar-2025 08:28:01 Europe/Berlin] Stock Processing - Product ID: 29 | Final Quantity to Update: 6
+[27-Mar-2025 08:28:01 Europe/Berlin] Processing Product - Data: Array
+(
+    [product_id] => 30
+    [quantity] => 37
+    [unit_id] => 1
+    [brand] => COMMSCOPE
+    [code] => NPC06UVDB-RD007F
+    [description] => NETCONNECT NPC CAT6, UTP, CM, RD, 7FT
+)
+
+[27-Mar-2025 08:28:01 Europe/Berlin] Product ID: 30 - Base Unit ID: 1
+[27-Mar-2025 08:28:01 Europe/Berlin] Skipping conversion for Product ID: 30 | Base Unit and Target Unit are the same.
+[27-Mar-2025 08:28:01 Europe/Berlin] No Computation Rule Found for Product ID: 30
+[27-Mar-2025 08:28:01 Europe/Berlin] Stock Processing - Product ID: 30 | Final Quantity to Update: 37
+[27-Mar-2025 08:28:01 Europe/Berlin] Processing Product - Data: Array
+(
+    [product_id] => 31
+    [quantity] => 185
+    [unit_id] => 1
+    [brand] => COMMSCOPE
+    [code] => NPC06UVDB-RD0010F
+    [description] => NETCONNECT CAT6, UTP, CM, RD, 10FT
+)
+
+[27-Mar-2025 08:28:01 Europe/Berlin] Product ID: 31 - Base Unit ID: 1
+[27-Mar-2025 08:28:01 Europe/Berlin] Skipping conversion for Product ID: 31 | Base Unit and Target Unit are the same.
+[27-Mar-2025 08:28:01 Europe/Berlin] No Computation Rule Found for Product ID: 31
+[27-Mar-2025 08:28:01 Europe/Berlin] Stock Processing - Product ID: 31 | Final Quantity to Update: 185
+[27-Mar-2025 08:28:01 Europe/Berlin] Processing Product - Data: Array
+(
+    [product_id] => 32
+    [quantity] => 18
+    [unit_id] => 1
+    [brand] => COMMSCOPE
+    [code] => CO155D2-07M002
+    [description] => CO1, CAT5E, UTP, CM, RED, 2M
+)
+
+[27-Mar-2025 08:28:01 Europe/Berlin] Product ID: 32 - Base Unit ID: 1
+[27-Mar-2025 08:28:01 Europe/Berlin] Skipping conversion for Product ID: 32 | Base Unit and Target Unit are the same.
+[27-Mar-2025 08:28:01 Europe/Berlin] No Computation Rule Found for Product ID: 32
+[27-Mar-2025 08:28:01 Europe/Berlin] Stock Processing - Product ID: 32 | Final Quantity to Update: 18
+[27-Mar-2025 08:28:01 Europe/Berlin] Processing Product - Data: Array
+(
+    [product_id] => 33
+    [quantity] => 9
+    [unit_id] => 1
+    [brand] => COMMSCOPE
+    [code] => 760237024
+    [description] => NFP-6-DM-1V-24 PATCH PANEL
+)
+
+[27-Mar-2025 08:28:01 Europe/Berlin] Product ID: 33 - Base Unit ID: 1
+[27-Mar-2025 08:28:01 Europe/Berlin] Skipping conversion for Product ID: 33 | Base Unit and Target Unit are the same.
+[27-Mar-2025 08:28:01 Europe/Berlin] No Computation Rule Found for Product ID: 33
+[27-Mar-2025 08:28:01 Europe/Berlin] Stock Processing - Product ID: 33 | Final Quantity to Update: 9
+[27-Mar-2025 08:28:01 Europe/Berlin] Processing Product - Data: Array
+(
+    [product_id] => 34
+    [quantity] => 4
+    [unit_id] => 1
+    [brand] => COMMSCOPE
+    [code] => 760180000
+    [description] => CAT5E 24 PORT PATCH PANEL
+)
+
+[27-Mar-2025 08:28:01 Europe/Berlin] Product ID: 34 - Base Unit ID: 1
+[27-Mar-2025 08:28:01 Europe/Berlin] Skipping conversion for Product ID: 34 | Base Unit and Target Unit are the same.
+[27-Mar-2025 08:28:01 Europe/Berlin] No Computation Rule Found for Product ID: 34
+[27-Mar-2025 08:28:01 Europe/Berlin] Stock Processing - Product ID: 34 | Final Quantity to Update: 4
+[27-Mar-2025 08:28:01 Europe/Berlin] Processing Product - Data: Array
+(
+    [product_id] => 35
+    [quantity] => 6
+    [unit_id] => 1
+    [brand] => COMMSCOPE
+    [code] => 760237040
+    [description] => CPP-URDM-SL-1U-24 COMM CKF ACL
+)
+
+[27-Mar-2025 08:28:01 Europe/Berlin] Product ID: 35 - Base Unit ID: 1
+[27-Mar-2025 08:28:01 Europe/Berlin] Skipping conversion for Product ID: 35 | Base Unit and Target Unit are the same.
+[27-Mar-2025 08:28:01 Europe/Berlin] No Computation Rule Found for Product ID: 35
+[27-Mar-2025 08:28:01 Europe/Berlin] Stock Processing - Product ID: 35 | Final Quantity to Update: 6
+[27-Mar-2025 08:28:01 Europe/Berlin] Processing Product - Data: Array
+(
+    [product_id] => 36
+    [quantity] => 4
+    [unit_id] => 1
+    [brand] => COMMSCOPE
+    [code] => 760241725
+    [description] => 1V FIBER OPTIC PANEL SUPPORT 3 ADP PLATES
+)
+
+[27-Mar-2025 08:28:01 Europe/Berlin] Product ID: 36 - Base Unit ID: 1
+[27-Mar-2025 08:28:01 Europe/Berlin] Skipping conversion for Product ID: 36 | Base Unit and Target Unit are the same.
+[27-Mar-2025 08:28:01 Europe/Berlin] No Computation Rule Found for Product ID: 36
+[27-Mar-2025 08:28:01 Europe/Berlin] Stock Processing - Product ID: 36 | Final Quantity to Update: 4
+[27-Mar-2025 08:28:01 Europe/Berlin] Processing Product - Data: Array
+(
+    [product_id] => 37
+    [quantity] => 2
+    [unit_id] => 1
+    [brand] => COMMSCOPE
+    [code] => 760241652
+    [description] => 1V PANEL 12LC DUPL MM
+)
+
+[27-Mar-2025 08:28:01 Europe/Berlin] Product ID: 37 - Base Unit ID: 1
+[27-Mar-2025 08:28:01 Europe/Berlin] Skipping conversion for Product ID: 37 | Base Unit and Target Unit are the same.
+[27-Mar-2025 08:28:01 Europe/Berlin] No Computation Rule Found for Product ID: 37
+[27-Mar-2025 08:28:01 Europe/Berlin] Stock Processing - Product ID: 37 | Final Quantity to Update: 2
+[27-Mar-2025 08:28:01 Europe/Berlin] Processing Product - Data: Array
+(
+    [product_id] => 38
+    [quantity] => 2
+    [unit_id] => 1
+    [brand] => COMMSCOPE
+    [code] => 1859532-2
+    [description] => C.A, MOD PLUG, 28 AWG, UTP, CG, 2M, BLUE
+)
+
+[27-Mar-2025 08:28:01 Europe/Berlin] Product ID: 38 - Base Unit ID: 1
+[27-Mar-2025 08:28:01 Europe/Berlin] Skipping conversion for Product ID: 38 | Base Unit and Target Unit are the same.
+[27-Mar-2025 08:28:01 Europe/Berlin] No Computation Rule Found for Product ID: 38
+[27-Mar-2025 08:28:01 Europe/Berlin] Stock Processing - Product ID: 38 | Final Quantity to Update: 2
+[27-Mar-2025 08:28:01 Europe/Berlin] Processing Product - Data: Array
+(
+    [product_id] => 39
+    [quantity] => 60
+    [unit_id] => 1
+    [brand] => COMMSCOPE
+    [code] => FBXLCUC11 - MXF003
+    [description] => PIGTAIL, RISER, SBJ, LS, 0.9MM, LC/UC, AQ, FT003
+)
+
+[27-Mar-2025 08:28:01 Europe/Berlin] Product ID: 39 - Base Unit ID: 1
+[27-Mar-2025 08:28:01 Europe/Berlin] Skipping conversion for Product ID: 39 | Base Unit and Target Unit are the same.
+[27-Mar-2025 08:28:01 Europe/Berlin] No Computation Rule Found for Product ID: 39
+[27-Mar-2025 08:28:01 Europe/Berlin] Stock Processing - Product ID: 39 | Final Quantity to Update: 60
+[27-Mar-2025 08:58:43 Europe/Berlin] JSON data received: {"products":[{"product_id":"9","quantity":"50","unit_id":"1","brand":"PAN-NET","code":"CJ688TPIU","description":"TX6 PLUS JACK MODULE WITH ENHANCED GIGA TX TERMINATION STYLE T567 A/B WIRING, RJ45 PATENT #RE38, WHITE"}],"posting_date":"2025-03-27","delivery_date":"2025-03-28","from_company_id":"2","to_company_id":"4","po_number":"hdfbkjabfjd","reference_po":"jnfjeabfj","dr_number":"ljfnjwefbj"}
+[27-Mar-2025 08:58:43 Europe/Berlin] Decoded data: Array
+(
+    [products] => Array
+        (
+            [0] => Array
+                (
+                    [product_id] => 9
+                    [quantity] => 50
+                    [unit_id] => 1
+                    [brand] => PAN-NET
+                    [code] => CJ688TPIU
+                    [description] => TX6 PLUS JACK MODULE WITH ENHANCED GIGA TX TERMINATION STYLE T567 A/B WIRING, RJ45 PATENT #RE38, WHITE
+                )
+
+        )
+
+    [posting_date] => 2025-03-27
+    [delivery_date] => 2025-03-28
+    [from_company_id] => 2
+    [to_company_id] => 4
+    [po_number] => hdfbkjabfjd
+    [reference_po] => jnfjeabfj
+    [dr_number] => ljfnjwefbj
+)
+
+[27-Mar-2025 08:58:43 Europe/Berlin] Total Products Received: 1
+[27-Mar-2025 08:58:43 Europe/Berlin] Processing Product - Data: Array
+(
+    [product_id] => 9
+    [quantity] => 50
+    [unit_id] => 1
+    [brand] => PAN-NET
+    [code] => CJ688TPIU
+    [description] => TX6 PLUS JACK MODULE WITH ENHANCED GIGA TX TERMINATION STYLE T567 A/B WIRING, RJ45 PATENT #RE38, WHITE
+)
+
+[27-Mar-2025 08:58:43 Europe/Berlin] Product ID: 9 - Base Unit ID: 1
+[27-Mar-2025 08:58:43 Europe/Berlin] Skipping conversion for Product ID: 9 | Base Unit and Target Unit are the same.
+[27-Mar-2025 08:58:43 Europe/Berlin] No Computation Rule Found for Product ID: 9
+[27-Mar-2025 08:58:43 Europe/Berlin] Stock Processing - Product ID: 9 | Final Quantity to Update: 50
+[27-Mar-2025 15:46:01 Europe/Berlin] JSON data received: {"products":[{"product_id":"5","quantity":"1","unit_id":"1","brand":"PAN-NET","code":"CJ688TGBU","description":"TX6 PLUS JACK MODULE WITH ENHANCED GIGA TX TERMINATION STYLE T567 A/B WIRING, RJ45 PATENT #RE38, 519 BLUE"}],"posting_date":"2025-03-27","delivery_date":"2025-03-28","from_company_id":"6","to_company_id":"4","po_number":"Kgdlgxy","reference_po":"Kgdoycy","dr_number":"Ohcohd"}
+[27-Mar-2025 15:46:01 Europe/Berlin] Decoded data: Array
+(
+    [products] => Array
+        (
+            [0] => Array
+                (
+                    [product_id] => 5
+                    [quantity] => 1
+                    [unit_id] => 1
+                    [brand] => PAN-NET
+                    [code] => CJ688TGBU
+                    [description] => TX6 PLUS JACK MODULE WITH ENHANCED GIGA TX TERMINATION STYLE T567 A/B WIRING, RJ45 PATENT #RE38, 519 BLUE
+                )
+
+        )
+
+    [posting_date] => 2025-03-27
+    [delivery_date] => 2025-03-28
+    [from_company_id] => 6
+    [to_company_id] => 4
+    [po_number] => Kgdlgxy
+    [reference_po] => Kgdoycy
+    [dr_number] => Ohcohd
+)
+
+[27-Mar-2025 15:46:01 Europe/Berlin] Total Products Received: 1
+[27-Mar-2025 15:46:01 Europe/Berlin] Processing Product - Data: Array
+(
+    [product_id] => 5
+    [quantity] => 1
+    [unit_id] => 1
+    [brand] => PAN-NET
+    [code] => CJ688TGBU
+    [description] => TX6 PLUS JACK MODULE WITH ENHANCED GIGA TX TERMINATION STYLE T567 A/B WIRING, RJ45 PATENT #RE38, 519 BLUE
+)
+
+[27-Mar-2025 15:46:01 Europe/Berlin] Product ID: 5 - Base Unit ID: 1
+[27-Mar-2025 15:46:01 Europe/Berlin] Skipping conversion for Product ID: 5 | Base Unit and Target Unit are the same.
+[27-Mar-2025 15:46:01 Europe/Berlin] No Computation Rule Found for Product ID: 5
+[27-Mar-2025 15:46:01 Europe/Berlin] Stock Processing - Product ID: 5 | Final Quantity to Update: 1
+[27-Mar-2025 16:01:33 Europe/Berlin] JSON data received: {"products":[{"product_id":"1","quantity":"1","unit_id":"1","brand":"PAN-NET","code":"CJ688TGBL","description":"TX6 PLUS JACK MODULE WITH ENHANCED GIGA TX TERMINATION STYLE T567 A/B WIRING, RJ45 PATENT #RE38, 519 BLACK"}],"posting_date":"2025-03-27","delivery_date":"2025-03-28","from_company_id":"4","to_company_id":"5","po_number":"Ftbjyvd","reference_po":", cgnjn t ","dr_number":" Vgnhbf"}
+[27-Mar-2025 16:01:33 Europe/Berlin] Decoded data: Array
+(
+    [products] => Array
+        (
+            [0] => Array
+                (
+                    [product_id] => 1
+                    [quantity] => 1
+                    [unit_id] => 1
+                    [brand] => PAN-NET
+                    [code] => CJ688TGBL
+                    [description] => TX6 PLUS JACK MODULE WITH ENHANCED GIGA TX TERMINATION STYLE T567 A/B WIRING, RJ45 PATENT #RE38, 519 BLACK
+                )
+
+        )
+
+    [posting_date] => 2025-03-27
+    [delivery_date] => 2025-03-28
+    [from_company_id] => 4
+    [to_company_id] => 5
+    [po_number] => Ftbjyvd
+    [reference_po] => , cgnjn t 
+    [dr_number] =>  Vgnhbf
+)
+
+[27-Mar-2025 16:01:33 Europe/Berlin] Total Products Received: 1
+[27-Mar-2025 16:01:34 Europe/Berlin] Processing Product - Data: Array
+(
+    [product_id] => 1
+    [quantity] => 1
+    [unit_id] => 1
+    [brand] => PAN-NET
+    [code] => CJ688TGBL
+    [description] => TX6 PLUS JACK MODULE WITH ENHANCED GIGA TX TERMINATION STYLE T567 A/B WIRING, RJ45 PATENT #RE38, 519 BLACK
+)
+
+[27-Mar-2025 16:01:34 Europe/Berlin] Product ID: 1 - Base Unit ID: 1
+[27-Mar-2025 16:01:34 Europe/Berlin] Skipping conversion for Product ID: 1 | Base Unit and Target Unit are the same.
+[27-Mar-2025 16:01:34 Europe/Berlin] No Computation Rule Found for Product ID: 1
+[27-Mar-2025 16:01:34 Europe/Berlin] Stock Processing - Product ID: 1 | Final Quantity to Update: 1
+[27-Mar-2025 16:12:42 Europe/Berlin] JSON data received: {"products":[{"product_id":"45","quantity":"20","unit_id":"1","brand":"National bookstore","code":"CJPBLMS","description":"Lamesa"}],"posting_date":"2025-03-27","delivery_date":"2025-03-29","from_company_id":"7","to_company_id":"7","po_number":"Hbh","reference_po":"Ycvut","dr_number":"Ojbyrcbu"}
+[27-Mar-2025 16:12:42 Europe/Berlin] Decoded data: Array
+(
+    [products] => Array
+        (
+            [0] => Array
+                (
+                    [product_id] => 45
+                    [quantity] => 20
+                    [unit_id] => 1
+                    [brand] => National bookstore
+                    [code] => CJPBLMS
+                    [description] => Lamesa
+                )
+
+        )
+
+    [posting_date] => 2025-03-27
+    [delivery_date] => 2025-03-29
+    [from_company_id] => 7
+    [to_company_id] => 7
+    [po_number] => Hbh
+    [reference_po] => Ycvut
+    [dr_number] => Ojbyrcbu
+)
+
+[27-Mar-2025 16:12:42 Europe/Berlin] Total Products Received: 1
+[27-Mar-2025 16:12:43 Europe/Berlin] Processing Product - Data: Array
+(
+    [product_id] => 45
+    [quantity] => 20
+    [unit_id] => 1
+    [brand] => National bookstore
+    [code] => CJPBLMS
+    [description] => Lamesa
+)
+
+[27-Mar-2025 16:12:43 Europe/Berlin] Product ID: 45 - Base Unit ID: 1
+[27-Mar-2025 16:12:43 Europe/Berlin] Skipping conversion for Product ID: 45 | Base Unit and Target Unit are the same.
+[27-Mar-2025 16:12:43 Europe/Berlin] No Computation Rule Found for Product ID: 45
+[27-Mar-2025 16:12:43 Europe/Berlin] Stock Processing - Product ID: 45 | Final Quantity to Update: 20
+[04-Apr-2025 08:18:55 Europe/Berlin] JSON data received: {"products":[{"product_id":"1","quantity":"10","unit_id":"1","brand":"PAN-NET","code":"CJ688TGBL","description":"TX6 JACK PLUS MODULE WITH ENHANCED GIGA TX TERMINATION STYLE T567 A/B WIRING, RJ45 PATENT #RE38, 519 BLACK"}],"posting_date":"","delivery_date":"","from_company_id":"5","to_company_id":"2","po_number":"PO 123","reference_po":"REF PO 123","dr_number":"DR 123"}
+[04-Apr-2025 08:18:55 Europe/Berlin] Decoded data: Array
+(
+    [products] => Array
+        (
+            [0] => Array
+                (
+                    [product_id] => 1
+                    [quantity] => 10
+                    [unit_id] => 1
+                    [brand] => PAN-NET
+                    [code] => CJ688TGBL
+                    [description] => TX6 JACK PLUS MODULE WITH ENHANCED GIGA TX TERMINATION STYLE T567 A/B WIRING, RJ45 PATENT #RE38, 519 BLACK
+                )
+
+        )
+
+    [posting_date] => 
+    [delivery_date] => 
+    [from_company_id] => 5
+    [to_company_id] => 2
+    [po_number] => PO 123
+    [reference_po] => REF PO 123
+    [dr_number] => DR 123
+)
+
+[04-Apr-2025 08:18:55 Europe/Berlin] Total Products Received: 1
+[04-Apr-2025 08:18:55 Europe/Berlin] Processing Product - Data: Array
+(
+    [product_id] => 1
+    [quantity] => 10
+    [unit_id] => 1
+    [brand] => PAN-NET
+    [code] => CJ688TGBL
+    [description] => TX6 JACK PLUS MODULE WITH ENHANCED GIGA TX TERMINATION STYLE T567 A/B WIRING, RJ45 PATENT #RE38, 519 BLACK
+)
+
+[04-Apr-2025 08:18:55 Europe/Berlin] Product ID: 1 - Base Unit ID: 1
+[04-Apr-2025 08:18:55 Europe/Berlin] Skipping conversion for Product ID: 1 | Base Unit and Target Unit are the same.
+[04-Apr-2025 08:18:55 Europe/Berlin] No Computation Rule Found for Product ID: 1
+[04-Apr-2025 08:18:55 Europe/Berlin] Stock Processing - Product ID: 1 | Final Quantity to Update: 10
+[04-Apr-2025 08:31:00 Europe/Berlin] JSON data received: {"products":[{"product_id":"1","quantity":"1","unit_id":"2","brand":"PAN-NET","code":"CJ688TGBL","description":"TX6 JACK PLUS MODULE WITH ENHANCED GIGA TX TERMINATION STYLE T567 A/B WIRING, RJ45 PATENT #RE38, 519 BLACK"}],"posting_date":"2025-04-03","delivery_date":"2025-04-04","from_company_id":"2","to_company_id":"5","po_number":"PO 456","reference_po":"REF PO 456","dr_number":"DR 456"}
+[04-Apr-2025 08:31:00 Europe/Berlin] Decoded data: Array
+(
+    [products] => Array
+        (
+            [0] => Array
+                (
+                    [product_id] => 1
+                    [quantity] => 1
+                    [unit_id] => 2
+                    [brand] => PAN-NET
+                    [code] => CJ688TGBL
+                    [description] => TX6 JACK PLUS MODULE WITH ENHANCED GIGA TX TERMINATION STYLE T567 A/B WIRING, RJ45 PATENT #RE38, 519 BLACK
+                )
+
+        )
+
+    [posting_date] => 2025-04-03
+    [delivery_date] => 2025-04-04
+    [from_company_id] => 2
+    [to_company_id] => 5
+    [po_number] => PO 456
+    [reference_po] => REF PO 456
+    [dr_number] => DR 456
+)
+
+[04-Apr-2025 08:31:00 Europe/Berlin] Total Products Received: 1
+[04-Apr-2025 08:31:00 Europe/Berlin] Processing Product - Data: Array
+(
+    [product_id] => 1
+    [quantity] => 1
+    [unit_id] => 2
+    [brand] => PAN-NET
+    [code] => CJ688TGBL
+    [description] => TX6 JACK PLUS MODULE WITH ENHANCED GIGA TX TERMINATION STYLE T567 A/B WIRING, RJ45 PATENT #RE38, 519 BLACK
+)
+
+[04-Apr-2025 08:31:00 Europe/Berlin] Product ID: 1 - Base Unit ID: 1
+[04-Apr-2025 08:31:00 Europe/Berlin] Conversion Found - Product ID: 1 | Base Unit: 1 → Target Unit: 2 | Factor: 12
+[04-Apr-2025 08:31:00 Europe/Berlin] Computation Rule Found - Product ID: 1 | Operation: *
+[04-Apr-2025 08:31:00 Europe/Berlin] Computation Applied - Product ID: 1 | Final Quantity: 12
+[04-Apr-2025 08:31:00 Europe/Berlin] Stock Processing - Product ID: 1 | Final Quantity to Update: 12
